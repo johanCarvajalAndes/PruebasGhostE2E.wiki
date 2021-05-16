@@ -3,7 +3,7 @@
 
 ## Que es cypress:
 Es una herramienta que permite las pruebas de extremo a extremo para aplicaciones web. Compatible con fremeworks de desarrollo web modernos. 
-
+https://www.cypress.io/how-it-works
 ## Pros:
 1. Es muy fácil de instalar lo que ahorra mucho de tiempo de adecuación del entorno. 
 2. Cuenta con una interfaz amigable lo que facilita el entendimiento de los resultados.
